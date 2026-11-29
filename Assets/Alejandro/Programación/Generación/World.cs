@@ -81,7 +81,7 @@ public class World : MonoBehaviour
 
         if (generador != null)
         {
-            generador.GenerarObjeto();
+            generador.GenerarAsteroide();
         }
 
         carril++;
@@ -111,7 +111,7 @@ public class World : MonoBehaviour
 
         if (generador != null)
         {
-            generador.GenerarObjeto();
+            generador.GenerarAsteroide();
         }
 
         return nuevoCarril;

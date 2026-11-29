@@ -1072,7 +1072,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8300264823614643591, guid: 5b4fac5f65ce1d244ac615bc3fe87eb9, type: 3}
       propertyPath: suelo.Array.size
-      value: 4
+      value: 10
       objectReference: {fileID: 0}
     - target: {fileID: 8300264823614643591, guid: 5b4fac5f65ce1d244ac615bc3fe87eb9, type: 3}
       propertyPath: 'suelo.Array.data[0]'
@@ -1081,11 +1081,39 @@ PrefabInstance:
     - target: {fileID: 8300264823614643591, guid: 5b4fac5f65ce1d244ac615bc3fe87eb9, type: 3}
       propertyPath: 'suelo.Array.data[1]'
       value: 
-      objectReference: {fileID: 7139473256796585414, guid: a601500b6f0f00a48b3f706cfb1b4996, type: 3}
+      objectReference: {fileID: 7469562373203485425, guid: 308f38cb319a14042ba93e570c8b1798, type: 3}
+    - target: {fileID: 8300264823614643591, guid: 5b4fac5f65ce1d244ac615bc3fe87eb9, type: 3}
+      propertyPath: 'suelo.Array.data[2]'
+      value: 
+      objectReference: {fileID: 7469562373203485425, guid: bdf8f51f4b8e5394da41cecc49bba3a4, type: 3}
     - target: {fileID: 8300264823614643591, guid: 5b4fac5f65ce1d244ac615bc3fe87eb9, type: 3}
       propertyPath: 'suelo.Array.data[3]'
       value: 
-      objectReference: {fileID: 7469562373203485425, guid: bdf8f51f4b8e5394da41cecc49bba3a4, type: 3}
+      objectReference: {fileID: 7139473256796585414, guid: a601500b6f0f00a48b3f706cfb1b4996, type: 3}
+    - target: {fileID: 8300264823614643591, guid: 5b4fac5f65ce1d244ac615bc3fe87eb9, type: 3}
+      propertyPath: 'suelo.Array.data[4]'
+      value: 
+      objectReference: {fileID: 7139473256796585414, guid: 65979a3a66f022a469b81c4d5880fd50, type: 3}
+    - target: {fileID: 8300264823614643591, guid: 5b4fac5f65ce1d244ac615bc3fe87eb9, type: 3}
+      propertyPath: 'suelo.Array.data[5]'
+      value: 
+      objectReference: {fileID: 7139473256796585414, guid: e108962defa9c5e4983b024364c697b8, type: 3}
+    - target: {fileID: 8300264823614643591, guid: 5b4fac5f65ce1d244ac615bc3fe87eb9, type: 3}
+      propertyPath: 'suelo.Array.data[6]'
+      value: 
+      objectReference: {fileID: 7139473256796585414, guid: 693409b3f0a9e2247b69f9874f6ef9a7, type: 3}
+    - target: {fileID: 8300264823614643591, guid: 5b4fac5f65ce1d244ac615bc3fe87eb9, type: 3}
+      propertyPath: 'suelo.Array.data[7]'
+      value: 
+      objectReference: {fileID: 7139473256796585414, guid: bb415726e98ce254fa8c0e63b894918a, type: 3}
+    - target: {fileID: 8300264823614643591, guid: 5b4fac5f65ce1d244ac615bc3fe87eb9, type: 3}
+      propertyPath: 'suelo.Array.data[8]'
+      value: 
+      objectReference: {fileID: 7139473256796585414, guid: 1065a63f455d089428c4abf558d11cc1, type: 3}
+    - target: {fileID: 8300264823614643591, guid: 5b4fac5f65ce1d244ac615bc3fe87eb9, type: 3}
+      propertyPath: 'suelo.Array.data[9]'
+      value: 
+      objectReference: {fileID: 7139473256796585414, guid: 2c71a4632795aff4a959711d47a6a8ff, type: 3}
     - target: {fileID: 8300264823614643591, guid: 5b4fac5f65ce1d244ac615bc3fe87eb9, type: 3}
       propertyPath: sueloVacio.Array.size
       value: 1
@@ -1096,11 +1124,11 @@ PrefabInstance:
       objectReference: {fileID: 2739321278986727648, guid: ee33879e9abb7eb42b4836d7692875e9, type: 3}
     - target: {fileID: 8300264823614643591, guid: 5b4fac5f65ce1d244ac615bc3fe87eb9, type: 3}
       propertyPath: probabilidadesCadaSuelo.Array.size
-      value: 4
+      value: 10
       objectReference: {fileID: 0}
     - target: {fileID: 8300264823614643591, guid: 5b4fac5f65ce1d244ac615bc3fe87eb9, type: 3}
       propertyPath: 'probabilidadesCadaSuelo.Array.data[0]'
-      value: 1
+      value: 1.5
       objectReference: {fileID: 0}
     - target: {fileID: 8300264823614643591, guid: 5b4fac5f65ce1d244ac615bc3fe87eb9, type: 3}
       propertyPath: 'probabilidadesCadaSuelo.Array.data[1]'
@@ -1108,11 +1136,35 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8300264823614643591, guid: 5b4fac5f65ce1d244ac615bc3fe87eb9, type: 3}
       propertyPath: 'probabilidadesCadaSuelo.Array.data[2]'
-      value: 3
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 8300264823614643591, guid: 5b4fac5f65ce1d244ac615bc3fe87eb9, type: 3}
       propertyPath: 'probabilidadesCadaSuelo.Array.data[3]'
-      value: 3
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8300264823614643591, guid: 5b4fac5f65ce1d244ac615bc3fe87eb9, type: 3}
+      propertyPath: 'probabilidadesCadaSuelo.Array.data[4]'
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 8300264823614643591, guid: 5b4fac5f65ce1d244ac615bc3fe87eb9, type: 3}
+      propertyPath: 'probabilidadesCadaSuelo.Array.data[5]'
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 8300264823614643591, guid: 5b4fac5f65ce1d244ac615bc3fe87eb9, type: 3}
+      propertyPath: 'probabilidadesCadaSuelo.Array.data[6]'
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 8300264823614643591, guid: 5b4fac5f65ce1d244ac615bc3fe87eb9, type: 3}
+      propertyPath: 'probabilidadesCadaSuelo.Array.data[7]'
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 8300264823614643591, guid: 5b4fac5f65ce1d244ac615bc3fe87eb9, type: 3}
+      propertyPath: 'probabilidadesCadaSuelo.Array.data[8]'
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 8300264823614643591, guid: 5b4fac5f65ce1d244ac615bc3fe87eb9, type: 3}
+      propertyPath: 'probabilidadesCadaSuelo.Array.data[9]'
+      value: 0.5
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
