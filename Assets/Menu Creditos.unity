@@ -516,7 +516,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 29a4287f90cbc5f4291b179d151cee8a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Creditos
-  velocidad: 0.6
+  velocidad: 1
 --- !u!1 &556214156
 GameObject:
   m_ObjectHideFlags: 0
