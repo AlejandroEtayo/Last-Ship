@@ -176,9 +176,9 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "A game based in Crossy Road\n\nGAME DESIGN\n-Aimar Anaya\n-Aimar Lasa\n-Alejandro
-    Etayo\n\nPROGRAMATION\n-Alejandro Etayo (Space Ship, World generation, Asteroids
-    and rocks, Menus)\n-Aimar Anaya (Camera, Menus)\n-Aimar Lasa (Lasers)\n\nART
+  m_text: "A game based in Crossy Road\n\n\n\n\n\n\n\nGAME DESIGN\n-Aimar Anaya\n-Aimar
+    Lasa\n-Alejandro Etayo\n\nPROGRAMATION\n-Alejandro Etayo (Space Ship, World generation,
+    Asteroids and rocks, Menus)\n-Aimar Anaya (Camera, Menus)\n-Aimar Lasa (Lasers)\n\nART
     \n-Aimar Lasa (Roads, Assets: Asteroids)\n-Aimar Anaya (Logo, Assets: Space Ship,
     Menus)\n\nMUSIC\n-Asier Gabilondo (Main theme)\n-Aimar Anaya (Assets: sounds)\n\nSPECIAL
     THANKS\n-Isaac Escudero\n-Ibai Gonzalez\n-Asier Gabilondo\n\n\n\nTHANKS FOR PLAYING"
@@ -309,10 +309,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0cd44c1031e13a943bb63640046fad76, type: 3}
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.CanvasScaler
-  m_UiScaleMode: 0
+  m_UiScaleMode: 1
   m_ReferencePixelsPerUnit: 100
   m_ScaleFactor: 1
-  m_ReferenceResolution: {x: 800, y: 600}
+  m_ReferenceResolution: {x: 1920, y: 1080}
   m_ScreenMatchMode: 0
   m_MatchWidthOrHeight: 0
   m_PhysicalUnit: 3
@@ -401,7 +401,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: 91}
+  m_AnchoredPosition: {x: 0, y: -242}
   m_SizeDelta: {x: 200, y: 50}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &494156854
@@ -516,7 +516,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 29a4287f90cbc5f4291b179d151cee8a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Creditos
-  velocidad: 1
+  velocidad: 90
 --- !u!1 &556214156
 GameObject:
   m_ObjectHideFlags: 0
