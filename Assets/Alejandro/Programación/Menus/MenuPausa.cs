@@ -34,6 +34,7 @@ public class MenuPausa : MonoBehaviour
         MenuPause.SetActive(false);
         Time.timeScale = 1;
         Pausado = false;
+        AudioListener.pause = false;
     }
 
     public void Pausar()
@@ -41,5 +42,6 @@ public class MenuPausa : MonoBehaviour
         MenuPause.SetActive(true);
         Time.timeScale = 0;
         Pausado = true;
+        AudioListener.pause = true;
     }
 }

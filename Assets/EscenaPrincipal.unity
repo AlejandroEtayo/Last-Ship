@@ -753,6 +753,54 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: ee33879e9abb7eb42b4836d7692875e9, type: 3}
+--- !u!1 &955865885
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 955865887}
+  - component: {fileID: 955865886}
+  m_Layer: 0
+  m_Name: GestorSonido
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &955865886
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 955865885}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1a0ab39d603b9f74e9dd1f2ea10d2ff4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::EfectosDeSonido
+  laser: {fileID: 8300000, guid: 0cf6e38db3465814fb8e34ff7ee538ab, type: 3}
+  naveMovimiento: {fileID: 8300000, guid: 002d2a5a041f8114fa463f3ef252d4b3, type: 3}
+  asteroide: {fileID: 8300000, guid: 3ed786ac3c2b19e4da3856ac2cd0bfdf, type: 3}
+  motorEstropeado: {fileID: 8300000, guid: bde75d37117c8af44b32fbd5ab245d0e, type: 3}
+--- !u!4 &955865887
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 955865885}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -4380.984, y: 0.00003, z: 30474.389}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &964703232
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -994,6 +1042,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ee790e99d8461984bb95d7665b13053a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Movimiento
+--- !u!4 &1089975988 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 2730731428169995100, guid: dd21d53cd5329cc44ab7ad49b3b944a8, type: 3}
+  m_PrefabInstance: {fileID: 1089975986}
+  m_PrefabAsset: {fileID: 0}
 --- !u!4 &1103095035 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 3630583255114090083, guid: 05f3057e870eba045ad86da84b6698b0, type: 3}
@@ -1223,6 +1276,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Main Camera
       objectReference: {fileID: 0}
+    - target: {fileID: 6939977749537422994, guid: f48283771116d104984c96e350afc546, type: 3}
+      propertyPath: jugador
+      value: 
+      objectReference: {fileID: 1089975988}
     - target: {fileID: 6939977749537422994, guid: f48283771116d104984c96e350afc546, type: 3}
       propertyPath: velocidadAvance
       value: 1.5
@@ -2092,3 +2149,4 @@ SceneRoots:
   - {fileID: 1299088223}
   - {fileID: 605486948}
   - {fileID: 109487572}
+  - {fileID: 955865887}
