@@ -1,4 +1,3 @@
-
 using UnityEngine;
 
 
@@ -10,10 +9,9 @@ public class SpawnLaser : MonoBehaviour
     
     public Transform LugarSpawn;
 
+    public float tiempoMinimo = 15.0f;
+    public float tiempoMaximo = 20.0f;
     
-    public float tiempoMinimo = 8.0f;
-    public float tiempoMaximo = 15.0f;
-
     
     private float tiempoRestante;
 
@@ -28,7 +26,7 @@ public class SpawnLaser : MonoBehaviour
 
     private void Update()
     {
-      
+
         tiempoRestante -= Time.deltaTime;
 
         
