@@ -119,6 +119,11 @@ NavMeshSettings:
     debug:
       m_Flags: 0
   m_NavMeshData: {fileID: 0}
+--- !u!4 &34857232 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 441653777121807955, guid: dd21d53cd5329cc44ab7ad49b3b944a8, type: 3}
+  m_PrefabInstance: {fileID: 948081339}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &133912050
 GameObject:
   m_ObjectHideFlags: 0
@@ -495,6 +500,22 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 441653777121807955, guid: dd21d53cd5329cc44ab7ad49b3b944a8, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 441653777121807955, guid: dd21d53cd5329cc44ab7ad49b3b944a8, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 441653777121807955, guid: dd21d53cd5329cc44ab7ad49b3b944a8, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 441653777121807955, guid: dd21d53cd5329cc44ab7ad49b3b944a8, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 441653777121807955, guid: dd21d53cd5329cc44ab7ad49b3b944a8, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
       value: -90
       objectReference: {fileID: 0}
@@ -585,7 +606,10 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 4275479393505170068, guid: dd21d53cd5329cc44ab7ad49b3b944a8, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1740367910}
   m_SourcePrefab: {fileID: 100100000, guid: dd21d53cd5329cc44ab7ad49b3b944a8, type: 3}
 --- !u!1001 &967147736
 PrefabInstance:
@@ -855,6 +879,30 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 6400924110223904442, guid: a601500b6f0f00a48b3f706cfb1b4996, type: 3}
   m_PrefabInstance: {fileID: 1480465220}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1740367909 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 4275479393505170068, guid: dd21d53cd5329cc44ab7ad49b3b944a8, type: 3}
+  m_PrefabInstance: {fileID: 948081339}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1740367910
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1740367909}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d8bbbf4b027a1f3449b60e921c56601c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Animaciones
+  velocidad: 1
+  Derecha: 90
+  Izquierda: -90
+  Atras: 180
+  Adelante: 0
+  Nave: {fileID: 34857232}
+  altura: 0.15
 --- !u!1001 &1806640133
 PrefabInstance:
   m_ObjectHideFlags: 0
