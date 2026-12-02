@@ -1272,6 +1272,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: -3.587
       objectReference: {fileID: 0}
+    - target: {fileID: 5181668184595425738, guid: f48283771116d104984c96e350afc546, type: 3}
+      propertyPath: m_RenderPostProcessing
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 5818134037986615197, guid: f48283771116d104984c96e350afc546, type: 3}
       propertyPath: m_Name
       value: Main Camera
