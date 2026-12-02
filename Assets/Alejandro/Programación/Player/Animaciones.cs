@@ -49,18 +49,18 @@ public class Animaciones : MonoBehaviour
 
     public void GiroDerecha(float angulo)
     {
-        Nave.rotation = Quaternion.Euler(0f, angulo, 0f);
+        Nave.rotation = Quaternion.Euler(0f, 90f, 0f);
     }
     public void GiroIzquierda(float angulo)
     {
-        Nave.rotation = Quaternion.Euler(0f, angulo, 0f);
+        Nave.rotation = Quaternion.Euler(0f, -90f, 0f);
     }
     public void GiroAtras(float angulo)
     {
-        Nave.rotation = Quaternion.Euler(0f, angulo, 0f);
+        Nave.rotation = Quaternion.Euler(0f, 180f, 0f);
     }
     public void GiroAdelante(float angulo)
     {
-        Nave.rotation = Quaternion.Euler(0f, angulo, 0f);
+        Nave.rotation = Quaternion.Euler(0f, 0f, 0f);
     }
 }
