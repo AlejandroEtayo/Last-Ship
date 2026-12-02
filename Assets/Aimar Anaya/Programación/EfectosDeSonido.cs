@@ -22,7 +22,7 @@ public class EfectosDeSonido : MonoBehaviour
 
     public void SonarNaveMovimiento(Vector3 posicion)
     {
-        AudioSource.PlayClipAtPoint(naveMovimiento, posicion);
+        AudioSource.PlayClipAtPoint(naveMovimiento, posicion, 0.45f);
     }
 
     public void SonarAsteroide(Vector3 posicion)
@@ -32,6 +32,13 @@ public class EfectosDeSonido : MonoBehaviour
 
     public void SonarMotorEstropeado(Vector3 posicion)
     {
-        AudioSource.PlayClipAtPoint(motorEstropeado, posicion);
+        GameObject objetoSonido = new GameObject("SonidoMuerte");
+        AudioSource fuente = objetoSonido.AddComponent<AudioSource>();
+        fuente.clip = motorEstropeado;
+        fuente.volume = 0.2f;
+        fuente.ignoreListenerPause = true;
+        fuente.Play();
+
+        objetoSonido.AddComponent<DesvanecerSonido>();
     }
 }
