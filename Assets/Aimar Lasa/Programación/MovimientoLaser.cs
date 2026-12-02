@@ -4,7 +4,7 @@ using UnityEngine;
 public class MovimientoLaser : MonoBehaviour
 {
    
-    public float speed = 10.0f;
+    public float speed = 20.0f;
 
   
     public Vector3 direccion = Vector3.right;

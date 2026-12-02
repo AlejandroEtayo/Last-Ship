@@ -1,39 +1,28 @@
 using UnityEngine;
 
-
 public class SpawnLaser : MonoBehaviour
 {
-   
     public GameObject LaserGenerado;
-
-    
     public Transform LugarSpawn;
 
-    public float tiempoMinimo = 15.0f;
-    public float tiempoMaximo = 20.0f;
-    
-    
+    public float tiempoMinimo = 3f;
+    public float tiempoMaximo = 10f;
+
     private float tiempoRestante;
+    private GameObject laserAnterior;
 
     private void Start()
     {
-      
-        GenerarLaser();
-
-       
         tiempoRestante = Random.Range(tiempoMinimo, tiempoMaximo);
     }
 
     private void Update()
     {
-
         tiempoRestante -= Time.deltaTime;
 
-        
-        if (tiempoRestante <= 0)
+        if (tiempoRestante <= 0f && laserAnterior == null)
         {
             GenerarLaser();
-
 
             tiempoRestante = Random.Range(tiempoMinimo, tiempoMaximo);
         }
@@ -41,12 +30,13 @@ public class SpawnLaser : MonoBehaviour
 
     private void GenerarLaser()
     {
-        if (LaserGenerado == null)
-        {
-            Debug.LogWarning("No hay laser que generar");
+        if (LaserGenerado == null || LugarSpawn == null)
             return;
-        }
 
-        Instantiate(LaserGenerado, LugarSpawn.position, LugarSpawn.rotation);
+        laserAnterior = Instantiate(
+            LaserGenerado,
+            LugarSpawn.position,
+            LugarSpawn.rotation
+        );
     }
 }
