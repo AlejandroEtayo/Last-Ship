@@ -1276,6 +1276,18 @@ PrefabInstance:
       propertyPath: m_RenderPostProcessing
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 5473146619007039210, guid: f48283771116d104984c96e350afc546, type: 3}
+      propertyPath: Loop
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5473146619007039210, guid: f48283771116d104984c96e350afc546, type: 3}
+      propertyPath: m_Volume
+      value: 0.2
+      objectReference: {fileID: 0}
+    - target: {fileID: 5473146619007039210, guid: f48283771116d104984c96e350afc546, type: 3}
+      propertyPath: m_Resource
+      value: 
+      objectReference: {fileID: 8300000, guid: b32bf10c182f4d74296a59e41e815a4c, type: 3}
     - target: {fileID: 5818134037986615197, guid: f48283771116d104984c96e350afc546, type: 3}
       propertyPath: m_Name
       value: Main Camera
