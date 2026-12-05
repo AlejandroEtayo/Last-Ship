@@ -528,6 +528,11 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: ee33879e9abb7eb42b4836d7692875e9, type: 3}
+--- !u!1 &646339725 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 2630512282950203999, guid: dd21d53cd5329cc44ab7ad49b3b944a8, type: 3}
+  m_PrefabInstance: {fileID: 1089975986}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &663516147 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 7215610009634459603, guid: 21a48b10352e8d845826a8fcef713f1d, type: 3}
@@ -996,6 +1001,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 64364094}
     - target: {fileID: 3156815817888112260, guid: dd21d53cd5329cc44ab7ad49b3b944a8, type: 3}
+      propertyPath: rotaciones
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 3156815817888112260, guid: dd21d53cd5329cc44ab7ad49b3b944a8, type: 3}
       propertyPath: sensorAtras
       value: 
       objectReference: {fileID: 1371934791}
@@ -1019,6 +1028,18 @@ PrefabInstance:
       propertyPath: m_Name
       value: PJ
       objectReference: {fileID: 0}
+    - target: {fileID: 6017082948619291460, guid: dd21d53cd5329cc44ab7ad49b3b944a8, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6017082948619291460, guid: dd21d53cd5329cc44ab7ad49b3b944a8, type: 3}
+      propertyPath: m_AnimatePhysics
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6017082948619291460, guid: dd21d53cd5329cc44ab7ad49b3b944a8, type: 3}
+      propertyPath: m_PlayAutomatically
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 7137825721128485933, guid: dd21d53cd5329cc44ab7ad49b3b944a8, type: 3}
       propertyPath: m_ProvidesContacts
       value: 0
@@ -1030,6 +1051,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 4275479393505170068, guid: dd21d53cd5329cc44ab7ad49b3b944a8, type: 3}
       insertIndex: -1
       addedObject: {fileID: 145201073}
+    - targetCorrespondingSourceObject: {fileID: 4275479393505170068, guid: dd21d53cd5329cc44ab7ad49b3b944a8, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1089975992}
   m_SourcePrefab: {fileID: 100100000, guid: dd21d53cd5329cc44ab7ad49b3b944a8, type: 3}
 --- !u!114 &1089975987 stripped
 MonoBehaviour:
@@ -1047,6 +1071,19 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 2730731428169995100, guid: dd21d53cd5329cc44ab7ad49b3b944a8, type: 3}
   m_PrefabInstance: {fileID: 1089975986}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1089975992
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 145201072}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d8bbbf4b027a1f3449b60e921c56601c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Animaciones
+  NaveArte: {fileID: 646339725}
 --- !u!4 &1103095035 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 3630583255114090083, guid: 05f3057e870eba045ad86da84b6698b0, type: 3}

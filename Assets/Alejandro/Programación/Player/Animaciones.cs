@@ -3,64 +3,70 @@ using UnityEngine;
 
 public class Animaciones : MonoBehaviour
 {
-    [SerializeField] private float velocidad = 3f;
-    [SerializeField] private float derecha = 90f;
-    [SerializeField] private float izquierda = -90f;
-    [SerializeField] private float atras = 180f;
-    [SerializeField] private float adelante = 0f;
-
-    public Transform Nave;
-
-    [SerializeField] private float altura = 0.15f;
+    public GameObject NaveArte;
 
     private Vector3 posicionInicial;
+    private Coroutine corrutinaIdle;
 
-    private Quaternion rotacionInicial;
     public void Start()
     {
-        posicionInicial = Nave.localPosition;
-        rotacionInicial = Nave.localRotation;
-        StartCoroutine(AnimacionIdle());
+        // Guardamos la posición inicial del arte
+        posicionInicial = NaveArte.transform.localPosition;
+
+        // Iniciamos la animación Idle permanentemente
+        corrutinaIdle = StartCoroutine(AnimacionIdle());
     }
      IEnumerator AnimacionIdle()
     {
         while (true)
         {
-            Nave.localRotation = rotacionInicial;
-            float tiempoanimado = 0f;
+            // Sube 
+            float tiempoanimado = 0;
 
-            while (tiempoanimado < 1)
+            while (tiempoanimado < 1.5f)
             {
-                tiempoanimado += Time.deltaTime * velocidad;
-                Nave.position = Vector3.Lerp(posicionInicial, posicionInicial + Vector3.up * altura, tiempoanimado);
+                tiempoanimado += Time.deltaTime;
+
+                float porcentaje = tiempoanimado / 1.5f;
+
+                    NaveArte.transform.localPosition = Vector3.Lerp(posicionInicial + new Vector3(0, -0.15f, 0), posicionInicial + new Vector3(0, 0.15f, 0),porcentaje);
+
                 yield return null;
             }
 
             tiempoanimado = 0f;
 
-            while (tiempoanimado < 1)
+            while (tiempoanimado < 1.5f)
             {
-                tiempoanimado += Time.deltaTime * velocidad;
-                Nave.position = Vector3.Lerp(posicionInicial + Vector3.up * altura, posicionInicial, tiempoanimado);
+                tiempoanimado += Time.deltaTime;
+
+                float porcentaje = tiempoanimado / 1.5f;
+
+                NaveArte.transform.localPosition = Vector3.Lerp(posicionInicial + new Vector3(0, 0.15f, 0), posicionInicial + new Vector3(0, -0.15f, 0), porcentaje);
+
                 yield return null;
             }
         }
     }
 
-    public void GiroDerecha(float angulo)
+    public void Derecha()
     {
-        Nave.rotation = Quaternion.Euler(0f, 90f, 0f);
+        Debug.LogWarning("Derecha");
+        NaveArte.transform.localRotation = Quaternion.Euler(0, 90, 0);
     }
-    public void GiroIzquierda(float angulo)
+    public void Izquierda()
     {
-        Nave.rotation = Quaternion.Euler(0f, -90f, 0f);
+        Debug.LogWarning("Izquierda");
+        NaveArte.transform.localRotation = Quaternion.Euler(0, -90, 0);
     }
-    public void GiroAtras(float angulo)
+    public void Arriba()
     {
-        Nave.rotation = Quaternion.Euler(0f, 180f, 0f);
+        Debug.LogWarning("Arriba");
+        NaveArte.transform.localRotation = Quaternion.Euler(0, 0, 0);
     }
-    public void GiroAdelante(float angulo)
+    public void Abajo()
     {
-        Nave.rotation = Quaternion.Euler(0f, 0f, 0f);
+        Debug.LogWarning("Abajo");
+        NaveArte.transform.localRotation = Quaternion.Euler(0, 180, 0);
     }
 }

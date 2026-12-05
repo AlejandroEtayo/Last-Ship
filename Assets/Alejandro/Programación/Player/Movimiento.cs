@@ -212,6 +212,7 @@ public class Movimiento : MonoBehaviour
         Posicion();
 
         EfectosDeSonido.instance.SonarNaveMovimiento(transform.position);          //Efecto de sonido de movimiento de la nave
+        GetComponent<Animaciones>().Arriba();
     }
     public void OnRetroceder(InputValue input)           //El jugador tiene un límite máximo de cuatro carriles para retroceder, este límite depende del record máximo que haya alcanzado el jugador
     {
@@ -239,6 +240,7 @@ public class Movimiento : MonoBehaviour
         Posicion();
 
         EfectosDeSonido.instance.SonarNaveMovimiento(transform.position);          //Efecto de sonido de movimiento de la nave
+        GetComponent<Animaciones>().Abajo();
     }
     public void OnIzquierda(InputValue input)           //El jugador se mueve lateralmente hasta que el mapa se lo impida
     {
@@ -258,6 +260,7 @@ public class Movimiento : MonoBehaviour
         Posicion();
 
         EfectosDeSonido.instance.SonarNaveMovimiento(transform.position);          //Efecto de sonido de movimiento de la nave
+       GetComponent<Animaciones>().Izquierda();
     }
 
     public void OnDerecha(InputValue input)
@@ -277,6 +280,7 @@ public class Movimiento : MonoBehaviour
         Posicion();
 
         EfectosDeSonido.instance.SonarNaveMovimiento(transform.position);          //Efecto de sonido de movimiento de la nave
+        GetComponent<Animaciones>().Derecha();
     }
     private void GuardarPosicionAnterior()
     {
