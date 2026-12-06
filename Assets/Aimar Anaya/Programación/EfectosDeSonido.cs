@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.UI;
 
 public class EfectosDeSonido : MonoBehaviour
 {
@@ -10,6 +11,7 @@ public class EfectosDeSonido : MonoBehaviour
     public AudioClip asteroide;
     public AudioClip motorEstropeado;
 
+    public Slider slidersonido;
     void Awake()
     {
         instance = this;
@@ -41,4 +43,10 @@ public class EfectosDeSonido : MonoBehaviour
 
         objetoSonido.AddComponent<DesvanecerSonido>();
     }
+
+    public void SonidosSlider()
+    {
+        AudioListener.volume = slidersonido.value;
+    }
+
 }

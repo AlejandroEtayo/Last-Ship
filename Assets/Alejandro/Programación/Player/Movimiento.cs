@@ -104,8 +104,7 @@ public class Movimiento : MonoBehaviour
         rb.MovePosition(siguientePosicion);
 
         // El movimiento ha terminado.
-        if (Mathf.Abs(destino.x - siguientePosicion.x) < 0.001f &&
-            Mathf.Abs(destino.z - siguientePosicion.z) < 0.001f)
+        if (Mathf.Abs(destino.x - siguientePosicion.x) < 0.001f && Mathf.Abs(destino.z - siguientePosicion.z) < 0.001f)
         {
             movimientoEnCurso = false;
 
@@ -135,11 +134,7 @@ public class Movimiento : MonoBehaviour
     {
         // Volvemos a la última casilla válida,
         // manteniendo la altura actual para conservar la gravedad.
-        rb.position = new Vector3(
-            destinoAnterior.x,
-            rb.position.y,
-            destinoAnterior.z
-        );
+        rb.position = new Vector3(destinoAnterior.x, rb.position.y, destinoAnterior.z);
 
         // Restauramos las coordenadas lógicas.
         posicionX = posicionXAnterior;
@@ -260,7 +255,7 @@ public class Movimiento : MonoBehaviour
         Posicion();
 
         EfectosDeSonido.instance.SonarNaveMovimiento(transform.position);          //Efecto de sonido de movimiento de la nave
-       GetComponent<Animaciones>().Izquierda();
+        GetComponent<Animaciones>().Izquierda();
     }
 
     public void OnDerecha(InputValue input)

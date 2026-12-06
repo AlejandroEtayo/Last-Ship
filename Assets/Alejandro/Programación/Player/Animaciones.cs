@@ -10,10 +10,10 @@ public class Animaciones : MonoBehaviour
 
     public void Start()
     {
-        // Guardamos la posición inicial del arte
+        // Guardar la posición inicial del arte de la nave para que siga acompañando a player
         posicionInicial = NaveArte.transform.localPosition;
 
-        // Iniciamos la animación Idle permanentemente
+        // Animación Idle permanentemente
         corrutinaIdle = StartCoroutine(AnimacionIdle());
     }
      IEnumerator AnimacionIdle()
@@ -34,6 +34,7 @@ public class Animaciones : MonoBehaviour
                 yield return null;
             }
 
+            // Baja
             tiempoanimado = 0f;
 
             while (tiempoanimado < 1.5f)
