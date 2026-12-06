@@ -43,6 +43,7 @@ public class Movimiento : MonoBehaviour
 
     void Start()
     {
+        AudioListener.pause = false; // Asegura que el audio no esté pausado al iniciar el juego
         rb = GetComponent<Rigidbody>();
 
         // Se guardala posición inicial del jugador

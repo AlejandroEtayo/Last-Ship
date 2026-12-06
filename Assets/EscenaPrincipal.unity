@@ -2092,6 +2092,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 4266939886646329464, guid: fb3e9cef11c33f64bb84fc040252234a, type: 3}
     - target: {fileID: 4921448764808507645, guid: 21a48b10352e8d845826a8fcef713f1d, type: 3}
+      propertyPath: m_Color.r
+      value: 0.88235295
+      objectReference: {fileID: 0}
+    - target: {fileID: 4921448764808507645, guid: 21a48b10352e8d845826a8fcef713f1d, type: 3}
       propertyPath: m_PreserveAspect
       value: 0
       objectReference: {fileID: 0}

@@ -24,6 +24,7 @@ public class NewMonoBehaviourScript : MonoBehaviour
         Debug.Log("Boton pulsado. Cargando escena: " + nombre);
         StartCoroutine(AnimacionTransicion());
         Time.timeScale = 1f;
+        AudioListener.pause = false;
         SceneManager.LoadScene(nombre);
     }
     public void salir()
