@@ -678,6 +678,10 @@ PrefabInstance:
       value: Barrera (1)
       objectReference: {fileID: 0}
     - target: {fileID: 8505257706538361275, guid: a1671b491e52aaf4ba6f2eb55cb8f6cd, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8505257706538361275, guid: a1671b491e52aaf4ba6f2eb55cb8f6cd, type: 3}
       propertyPath: m_LocalPosition.x
       value: 9.992
       objectReference: {fileID: 0}
@@ -738,6 +742,10 @@ PrefabInstance:
     - target: {fileID: 3322991549679853841, guid: a1671b491e52aaf4ba6f2eb55cb8f6cd, type: 3}
       propertyPath: m_Name
       value: Barrera
+      objectReference: {fileID: 0}
+    - target: {fileID: 8505257706538361275, guid: a1671b491e52aaf4ba6f2eb55cb8f6cd, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8505257706538361275, guid: a1671b491e52aaf4ba6f2eb55cb8f6cd, type: 3}
       propertyPath: m_LocalPosition.x
