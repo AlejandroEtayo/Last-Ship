@@ -4,14 +4,15 @@ using UnityEngine;
 public class AnimacionAsteroide : MonoBehaviour
 {
     public GameObject AsteroideArte;
-    private Vector3 posicionInicial;
+    //En este caso se guarda la rotacion inicial del asteroide
+    private Quaternion posicionInicial;
     private Coroutine corrutinaIdle;
 
 
     public void Start()
     {
         // Guardar la posición inicial del asteroide para que siga acompañando al trigger
-        posicionInicial = AsteroideArte.transform.localRotation.eulerAngles;
+        posicionInicial = AsteroideArte.transform.localRotation;
         corrutinaIdle = StartCoroutine(AnimacionIdle());
 
     }
@@ -19,22 +20,34 @@ public class AnimacionAsteroide : MonoBehaviour
     {
         while (true)
         {
-            // Gira
-            float tiempoanimado = 0;
-            while (tiempoanimado < 1.5f)
+            float tiempoanimado = 10f;
+            float tiempoTerminado = 0f;
+
+            //Aqui se hace la rotacion del asteroide de 0 a 90 grados y luego de 90 a 0 grados
+
+            Quaternion rotacionInicial = posicionInicial;
+            Quaternion GiroInicial = posicionInicial;
+
+            Quaternion rotacionFinal = posicionInicial * Quaternion.Euler(0, 0, 160);
+            
+            //Quaternion GiroFinal = posicionInicial * Quaternion.Euler(0, 450, 0);
+
+            while (tiempoTerminado < tiempoanimado)
             {
-                tiempoanimado += Time.deltaTime;
-                float porcentaje = tiempoanimado / 45f;
-                AsteroideArte.transform.localRotation = Quaternion.Euler(Vector3.Lerp(posicionInicial + new Vector3(0, 0, 0), posicionInicial + new Vector3(0, 0, 45), porcentaje));
+                tiempoTerminado += Time.deltaTime;
+                //Se calcula el porcentaje de tiempo transcurrido para interpolar la rotación
+                float porcentaje = tiempoTerminado / tiempoanimado;
+                AsteroideArte.transform.localRotation = Quaternion.Lerp(rotacionInicial, rotacionFinal, porcentaje);
+                //AsteroideArte.transform.localRotation = Quaternion.Lerp(GiroInicial, GiroFinal, porcentaje);
                 yield return null;
             }
-            // Gira
-            tiempoanimado = 0f;
-            while (tiempoanimado < 1.5f)
+            while (tiempoTerminado > tiempoanimado)
             {
-                tiempoanimado += Time.deltaTime;
-                float porcentaje = tiempoanimado / 45f;
-                AsteroideArte.transform.localRotation = Quaternion.Euler(Vector3.Lerp(posicionInicial + new Vector3(0, 90, 45), posicionInicial + new Vector3(0, 0, 0), porcentaje));
+                tiempoTerminado -= Time.deltaTime;
+                //Se calcula el porcentaje de tiempo transcurrido para interpolar la rotación
+                float porcentaje = tiempoTerminado / tiempoanimado;
+                AsteroideArte.transform.localRotation = Quaternion.Lerp(rotacionInicial, rotacionFinal, porcentaje);
+                //AsteroideArte.transform.localRotation = Quaternion.Lerp(GiroInicial, GiroFinal, porcentaje);
                 yield return null;
             }
         }
