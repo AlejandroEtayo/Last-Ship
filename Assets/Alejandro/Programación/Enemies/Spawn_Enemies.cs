@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.EventSystems;
 
 //Función para meter a los asteroides en un bucle infinito de posciones y su velocidad de movimiento
 public class Spawn_Enemies : MonoBehaviour
@@ -7,7 +8,7 @@ public class Spawn_Enemies : MonoBehaviour
     public float speed = 5.0f;
     // Dirección del movimiento
     public Vector3 direccion = Vector3.left;
-    void Update()
+    public void Update()
     {
         // Mueve el objeto de forma constante e independiente de los FPS
         transform.Translate(direccion.normalized * speed * Time.deltaTime);

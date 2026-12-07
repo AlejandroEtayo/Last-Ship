@@ -267,6 +267,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4026743695751141685, guid: c1c326fd0076cb740bad3e10afd5c906, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 8740440139193769807, guid: c1c326fd0076cb740bad3e10afd5c906, type: 3}
       propertyPath: m_Name
       value: "Asteroide R\xE1pido"
@@ -281,7 +285,10 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 550978277774782251, guid: c1c326fd0076cb740bad3e10afd5c906, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1973781989}
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 8740440139193769807, guid: c1c326fd0076cb740bad3e10afd5c906, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 924139473}
   m_SourcePrefab: {fileID: 100100000, guid: c1c326fd0076cb740bad3e10afd5c906, type: 3}
 --- !u!4 &690217041 stripped
 Transform:
@@ -375,7 +382,7 @@ Transform:
   m_GameObject: {fileID: 718753045}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 14, y: -24, z: -48}
+  m_LocalPosition: {x: 1.248, y: 1.06, z: -2.862}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -425,6 +432,24 @@ MonoBehaviour:
     m_VarianceClampScale: 0.9
     m_ContrastAdaptiveSharpening: 0
   m_Version: 2
+--- !u!1 &924139472 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 8740440139193769807, guid: c1c326fd0076cb740bad3e10afd5c906, type: 3}
+  m_PrefabInstance: {fileID: 690217040}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &924139473
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 924139472}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 56b7b32747a5f3d4c82b5912fb5e112c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::AnimacionAsteroide
+  AsteroideArte: {fileID: 1942089149}
 --- !u!1001 &970024224
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -813,6 +838,11 @@ Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 4ad803c1aa79f1c449f45b9f68174eca, type: 3}
   m_PrefabInstance: {fileID: 1386806491}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1942089149 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 7883604984642836351, guid: e36510ecf4b0c944e9d6dbe2f7a5372e, type: 3}
+  m_PrefabInstance: {fileID: 1973781988}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &1973781988
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -875,27 +905,27 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -7558861813518721028, guid: e36510ecf4b0c944e9d6dbe2f7a5372e, type: 3}
       propertyPath: m_LocalScale.x
-      value: 1
+      value: 1.0302
       objectReference: {fileID: 0}
     - target: {fileID: -7558861813518721028, guid: e36510ecf4b0c944e9d6dbe2f7a5372e, type: 3}
       propertyPath: m_LocalScale.y
-      value: 1
+      value: 1.1806701
       objectReference: {fileID: 0}
     - target: {fileID: -7558861813518721028, guid: e36510ecf4b0c944e9d6dbe2f7a5372e, type: 3}
       propertyPath: m_LocalScale.z
-      value: 1
+      value: 1.1124
       objectReference: {fileID: 0}
     - target: {fileID: -7558861813518721028, guid: e36510ecf4b0c944e9d6dbe2f7a5372e, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 2
+      value: -0.13
       objectReference: {fileID: 0}
     - target: {fileID: -7558861813518721028, guid: e36510ecf4b0c944e9d6dbe2f7a5372e, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 2
+      value: 1.11
       objectReference: {fileID: 0}
     - target: {fileID: -7558861813518721028, guid: e36510ecf4b0c944e9d6dbe2f7a5372e, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 2
+      value: -0.36
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: e36510ecf4b0c944e9d6dbe2f7a5372e, type: 3}
       propertyPath: m_Name
@@ -904,7 +934,7 @@ PrefabInstance:
     - target: {fileID: 5141037632532537675, guid: e36510ecf4b0c944e9d6dbe2f7a5372e, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: 4854980dc18d67b44b22c4130715078d, type: 2}
+      objectReference: {fileID: 2100000, guid: dd247453a83483841bf982080c5c225f, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
