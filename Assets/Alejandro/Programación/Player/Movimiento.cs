@@ -3,7 +3,7 @@ using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.InputSystem;
 using TMPro; // Para TextMesh Pro
-
+using UnityEngine.SceneManagement;
 
 public class Movimiento : MonoBehaviour
 {
@@ -328,11 +328,16 @@ public class Movimiento : MonoBehaviour
 
         if (other.CompareTag("Enemy"))
         {
-            Destroy(other.gameObject);
             Debug.Log("El personaje ha muerto");
+
+            // Guardar récord antes de reiniciar posición
+            score.EvaluarPuntos(score.MaxScore);
+
+            // Destruir enemigo
+            Destroy(other.gameObject);
+
+            // Teletransportar jugador
             transform.position = PosicionInicial.position;
-            score.EvaluarPuntos(record);  //La puntuación que se evalua es la de Carril, que es la posición máxima que ha alcanzado el jugador en el eje Z
-            
         }
     }
 }

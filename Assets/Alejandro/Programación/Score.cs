@@ -13,13 +13,14 @@ public class Score : MonoBehaviour
 
     void Start()
     {
-        MaxScore = jugador.carril;
+        record = PlayerPrefs.GetInt("HighScore", 0); // Cargar el récord guardado
+        RecordTexto.text = "Récord: " + record; // Mostrar el récord en la interfaz
     }
 
     void Update()
     {
         // Obtener la posición actual del jugador desde el script de movimiento
-        PosActual = (int)jugador.posicionZ;
+        PosActual = (int)jugador.transform.position.z   ;
 
         // Actualizar el récord si se supera
         if (PosActual > MaxScore)
@@ -33,12 +34,17 @@ public class Score : MonoBehaviour
 
     public void EvaluarPuntos(int puntos)
     {
+        Debug.LogWarning("Puntos recibidos: " + puntos);
+        Debug.LogWarning("Récord anterior: " + record);
+
         if (puntos > record)
         {
             record = puntos;
             PlayerPrefs.SetInt("HighScore", record);
             PlayerPrefs.Save();
-            Debug.Log("¡Nuevo récord: " + record);
+            RecordTexto.text = "Récord: " + record.ToString(); // Actualizar el texto del récord
+            Debug.LogWarning("¡Nuevo récord: " + record);
+
         }
         else
         {

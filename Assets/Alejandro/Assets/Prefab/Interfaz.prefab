@@ -281,7 +281,6 @@ GameObject:
   - component: {fileID: 1645283924007823100}
   - component: {fileID: 8001033919867980593}
   - component: {fileID: 5383835244850668621}
-  - component: {fileID: 5057444662898258007}
   m_Layer: 5
   m_Name: "Puntuaci\xF3n max"
   m_TagString: Untagged
@@ -408,24 +407,6 @@ MonoBehaviour:
   m_hasFontAssetChanged: 0
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
---- !u!114 &5057444662898258007
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 3588068923730088276}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: d4d9f5d8401641942ad16fd79e77d4e1, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Score
-  MaxScore: 0
-  PosActual: 0
-  record: 0
-  PuntuacionTexto: {fileID: 567890022337078305}
-  RecordTexto: {fileID: 5383835244850668621}
-  jugador: {fileID: 0}
 --- !u!1 &4539629112378664762
 GameObject:
   m_ObjectHideFlags: 0
@@ -1054,7 +1035,6 @@ GameObject:
   - component: {fileID: 4770187871248210219}
   - component: {fileID: 387555690483063822}
   - component: {fileID: 567890022337078305}
-  - component: {fileID: 8033973662074504567}
   m_Layer: 5
   m_Name: "Texto Puntuaci\xF3n"
   m_TagString: Untagged
@@ -1181,24 +1161,6 @@ MonoBehaviour:
   m_hasFontAssetChanged: 0
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
---- !u!114 &8033973662074504567
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 8472159169786380141}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: d4d9f5d8401641942ad16fd79e77d4e1, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Score
-  MaxScore: 0
-  PosActual: 0
-  record: 0
-  PuntuacionTexto: {fileID: 567890022337078305}
-  RecordTexto: {fileID: 5383835244850668621}
-  jugador: {fileID: 0}
 --- !u!1 &9048587865828066398
 GameObject:
   m_ObjectHideFlags: 0
