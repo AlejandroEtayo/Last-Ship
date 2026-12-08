@@ -1209,7 +1209,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8300264823614643591, guid: 5b4fac5f65ce1d244ac615bc3fe87eb9, type: 3}
       propertyPath: SueloSpawn
-      value: 100
+      value: 150
       objectReference: {fileID: 0}
     - target: {fileID: 8300264823614643591, guid: 5b4fac5f65ce1d244ac615bc3fe87eb9, type: 3}
       propertyPath: suelo.Array.size
@@ -1269,43 +1269,43 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8300264823614643591, guid: 5b4fac5f65ce1d244ac615bc3fe87eb9, type: 3}
       propertyPath: 'probabilidadesCadaSuelo.Array.data[0]'
-      value: 1.5
+      value: 1.25
       objectReference: {fileID: 0}
     - target: {fileID: 8300264823614643591, guid: 5b4fac5f65ce1d244ac615bc3fe87eb9, type: 3}
       propertyPath: 'probabilidadesCadaSuelo.Array.data[1]'
-      value: 2
+      value: 2.25
       objectReference: {fileID: 0}
     - target: {fileID: 8300264823614643591, guid: 5b4fac5f65ce1d244ac615bc3fe87eb9, type: 3}
       propertyPath: 'probabilidadesCadaSuelo.Array.data[2]'
-      value: 2
+      value: 2.25
       objectReference: {fileID: 0}
     - target: {fileID: 8300264823614643591, guid: 5b4fac5f65ce1d244ac615bc3fe87eb9, type: 3}
       propertyPath: 'probabilidadesCadaSuelo.Array.data[3]'
-      value: 1
+      value: 0.55
       objectReference: {fileID: 0}
     - target: {fileID: 8300264823614643591, guid: 5b4fac5f65ce1d244ac615bc3fe87eb9, type: 3}
       propertyPath: 'probabilidadesCadaSuelo.Array.data[4]'
-      value: 0.5
+      value: 0.55
       objectReference: {fileID: 0}
     - target: {fileID: 8300264823614643591, guid: 5b4fac5f65ce1d244ac615bc3fe87eb9, type: 3}
       propertyPath: 'probabilidadesCadaSuelo.Array.data[5]'
-      value: 0.5
+      value: 0.55
       objectReference: {fileID: 0}
     - target: {fileID: 8300264823614643591, guid: 5b4fac5f65ce1d244ac615bc3fe87eb9, type: 3}
       propertyPath: 'probabilidadesCadaSuelo.Array.data[6]'
-      value: 0.5
+      value: 0.55
       objectReference: {fileID: 0}
     - target: {fileID: 8300264823614643591, guid: 5b4fac5f65ce1d244ac615bc3fe87eb9, type: 3}
       propertyPath: 'probabilidadesCadaSuelo.Array.data[7]'
-      value: 0.5
+      value: 0.55
       objectReference: {fileID: 0}
     - target: {fileID: 8300264823614643591, guid: 5b4fac5f65ce1d244ac615bc3fe87eb9, type: 3}
       propertyPath: 'probabilidadesCadaSuelo.Array.data[8]'
-      value: 0.5
+      value: 0.55
       objectReference: {fileID: 0}
     - target: {fileID: 8300264823614643591, guid: 5b4fac5f65ce1d244ac615bc3fe87eb9, type: 3}
       propertyPath: 'probabilidadesCadaSuelo.Array.data[9]'
-      value: 0.5
+      value: 0.55
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

@@ -153,7 +153,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -4.171, y: 0}
+  m_AnchoredPosition: {x: -4.171, y: -93}
   m_SizeDelta: {x: 1309.0063, y: 50}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &99129515
@@ -176,12 +176,15 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "A game based in Crossy Road\n\n\n\n\n\n\n\nGAME DESIGN\n-Aimar Anaya\n-Aimar
-    Lasa\n-Alejandro Etayo\n\nPROGRAMATION\n-Alejandro Etayo (Space Ship, World generation,
-    Asteroids and rocks, Menus)\n-Aimar Anaya (Camera, Menus)\n-Aimar Lasa (Lasers)\n\nART
-    \n-Aimar Lasa (Roads, Assets: Asteroids)\n-Aimar Anaya (Logo, Assets: Space Ship,
-    Menus)\n\nMUSIC\n-Asier Gabilondo (Main theme)\n-Aimar Anaya (Assets: sounds)\n\nSPECIAL
-    THANKS\n-Isaac Escudero\n-Ibai Gonzalez\n-Asier Gabilondo\n\n\n\nTHANKS FOR PLAYING"
+  m_text: "A game based in Crossy Road\n\n\n\n\n\n\n\n\n\n\n\n\n\nGAME DESIGN\n-Aimar
+    Anaya\n-Aimar Lasa\n-Alejandro Etayo\n\n\nPROGRAMING\n-Alejandro Etayo (Space
+    Ship, World generation, Asteroids and rocks, Menus)\n-Aimar Anaya (Camera, Menus)\n-Aimar
+    Lasa (Lasers, World Barriers)\n\n\nART \n-Aimar Lasa (Roads, Lasers, Assets:
+    Asteroids)\n-Aimar Anaya (Logo, Assets: Space Ship, Menus)\n\n\nWORLD BUILDING\n-Aimar
+    Lasa (Asteroids, Lasers, Roads)\n-Aimar Anaya (Sounds, Player)\n-Alejandro Etayo
+    (Roads, Rocks)\n\n\nMUSIC\n-Asier Gabilondo (Main theme)\n-Aimar Anaya (Assets:
+    sounds)\n\n\nSPECIAL THANKS\n-Isaac Escudero\n-Ibai Gonzalez\n-Asier Gabilondo\n\n\n\n\nTHANKS
+    FOR PLAYING"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -1105,7 +1108,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 0.88235295, g: 1, b: 1, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -1285,7 +1288,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -2.0845, y: 134.3053}
+  m_AnchoredPosition: {x: -2.0845, y: 30}
   m_SizeDelta: {x: 427.6159, y: 140.2553}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1893145876
